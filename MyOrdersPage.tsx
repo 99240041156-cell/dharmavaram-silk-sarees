@@ -17,7 +17,7 @@ export const MyOrdersPage: React.FC = () => {
     const { data: { user } } = await supabase.auth.getUser();
     
     if (!user) {
-      navigate('/login'); // Kick them out if not logged in
+      navigate('/register'); // Redirect to Register page if not logged in
       return;
     }
 
